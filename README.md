@@ -1,46 +1,51 @@
-<!-- Animated Header Banner -->
+<!-- Top Dark Gothic Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=220&section=header&text=Hey%20there,%20I'm%20Muhammad%20Akib%20Akbar!&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Open%20Source%20Enthusiast&descAlignY=60&descSize=18" width="100%" />
+  <img src="./header.jpeg" width="100%" />
 </div>
 
-<!-- Animated Typing Subtitle -->
+<br/>
+
+<!-- Centered About Me Section -->
+<h3 align="center">About Me</h3>
+
+I'm **Muhammad Akib Akbar**, from Bangladesh 🇧🇩. I'm passionate about building clean, interactive web applications and solving complex problems with code.
+
+- 🚀 **Building now:** Responsive web apps with React & Firebase
+- 🎯 **Goal:** Mastering full-stack architecture and Data Structures & Algorithms in C++
+- 💡 **Open to:** Frontend projects, open-source collaboration, and developer roles
+- 💬 **Any questions?** Feel free to reach out!
+
+<br/>
+
+<!-- Languages and Activity (Radar + Bars + 4-Column Card) -->
+<h3 align="center">Languages and activity</h3>
+
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+scalable+software+%F0%9F%9A%80;Exploring+modern+tech+%26+problem+solving+%E2%9A%A1;Always+learning,+always+shipping+%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akib956070&theme=github_dark" height="200" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akib956070&theme=github_dark" height="200" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akib956070&theme=github_dark" width="85%" />
+</div>
+
+<br/>
+
+<!-- Contacts Section -->
+<h3 align="center">Contacts</h3>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/muhammad-akib-712a1a389/" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-14B8A6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/akib956070" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-14B8A6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </div>
 
 <br/>
 
-<!-- Social Badges -->
+<!-- Bottom Cybernetic Artwork Showcase -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/muhammad-akib-712a1a389/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/akib956070" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</div>
-
----
-
-### 👨‍💻 About Me
-
-- 🔭 **Currently working on:** Building projects and exploring new technologies.
-- 🌱 **Currently learning:** System design, clean architecture, and modern tools.
-- 👯 **Looking to collaborate on:** Interesting software projects, open-source initiatives, and team builds.
-- 💬 **Ask me about:** Programming, project ideas, and tech workflows.
-- ⚡ **Fun fact:** A clean commit history feels better than a fresh cup of coffee.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,firebase,c,cpp,git,github,vscode&perline=5" />
-</div>
-
-<!-- Animated Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1F6FEB,100:0D1117&height=120&section=footer" width="100%" />
+  <img src="./footer.jpeg" width="100%" />
 </div>
