@@ -1,12 +1,12 @@
 <!-- Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=220&section=header&text=Hey%20there,%20I'm%20Your%20Name!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Open%20Source%20Enthusiast%20%7C%20Problem%20Solver&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=220&section=header&text=Hey%20there,%20I'm%20Muhammad%20Akib%20Akbar!&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Open%20Source%20Enthusiast&descAlignY=60&descSize=18" width="100%" />
 </div>
 
 <!-- Animated Typing Subtitle -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+scalable+web+applications+%F0%9F%9A%80;Exploring+AI+%26+Cloud+Architecture+%E2%98%81%EF%B8%8F;Always+learning,+always+shipping+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+scalable+software+%F0%9F%9A%80;Exploring+modern+tech+%26+problem+solving+%E2%9A%A1;Always+learning,+always+shipping+%F0%9F%92%BB" alt="Typing SVG" />
   </a>
 </div>
 
@@ -14,11 +14,11 @@
 
 <!-- Social Badges -->
 <div align="center">
-  <a href="https://linkedin.com/in/YOUR_USERNAME" target="_blank">
+  <a href="https://www.linkedin.com/in/muhammad-akib-712a1a389/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://twitter.com/YOUR_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  <a href="https://github.com/YOUR_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://yourportfolio.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
@@ -32,18 +32,18 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 **Currently working on:** Building full-stack applications and contributing to open-source tools.
-- 🌱 **Currently learning:** System Design, Rust, and Generative AI workflows.
-- 👯 **Looking to collaborate on:** Developer tools, web apps, and interesting side projects.
-- 💬 **Ask me about:** JavaScript/TypeScript, React, Node.js, Python, or Docker.
-- ⚡ **Fun fact:** I debug faster with dark mode and a strong cup of coffee.
+- 🔭 **Currently working on:** Building projects and exploring new technologies.
+- 🌱 **Currently learning:** System design, clean architecture, and modern tools.
+- 👯 **Looking to collaborate on:** Interesting software projects, open-source initiatives, and team builds.
+- 💬 **Ask me about:** Programming, project ideas, and tech workflows.
+- ⚡ **Fun fact:** A clean commit history feels better than a fresh cup of coffee.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,express,tailwind,postgres,mongodb,docker,git,github,linux,aws&perline=8" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,express,tailwind,postgres,mongodb,docker,git,github,linux&perline=7" />
 </div>
 
 ---
@@ -61,10 +61,9 @@
 
 ---
 
-### 🐍 Contribution Activity
+### 📈 Contribution Activity
 
 <div align="center">
-  <!-- Note: Requires a GitHub Action (Platane/snk) to generate the snake SVG, or you can replace this with a standard activity graph -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" width="100%" />
 </div>
 
