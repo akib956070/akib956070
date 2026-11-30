@@ -1,6 +1,6 @@
 <!-- Top Dark Gothic Header Banner -->
 <div align="center">
-  <img src="./header.jpeg" width="100%" />
+  <img src="./header.jpg" width="100%" />
 </div>
 
 <br/>
@@ -47,5 +47,5 @@ I'm **Muhammad Akib Akbar**, from Bangladesh 🇧🇩. I'm passionate about buil
 
 <!-- Bottom Cybernetic Artwork Showcase -->
 <div align="center">
-  <img src="./footer.jpeg" width="100%" />
+  <img src="./footer.jpg" width="100%" />
 </div>
